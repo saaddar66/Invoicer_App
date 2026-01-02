@@ -1,0 +1,136 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+input CreateCustomerInput {
+  address: String
+  contact: String
+  email: String
+  name: String!
+}
+
+input CreateInvoiceInput {
+  customerId: String!
+  date: String
+  total: Float!
+}
+
+input CreateProductInput {
+  description: String
+  name: String!
+  price: Float!
+  quantity: Float
+}
+
+input CreateUserInput {
+  email: String!
+  name: String!
+  password: String!
+  role: String
+}
+
+type Customer {
+  address: String
+  contact: String
+  email: String
+  id: ID!
+  name: String!
+}
+
+type Invoice {
+  customer: Customer
+  customerId: ID!
+  date: String
+  id: ID!
+  total: Float!
+}
+
+input LoginInput {
+  email: String!
+  password: String!
+}
+
+type LoginResponse {
+  accessToken: String!
+  user: User!
+}
+
+type Mutation {
+  createCustomer(input: CreateCustomerInput!): Customer!
+  createInvoice(input: CreateInvoiceInput!): Invoice!
+  createProduct(input: CreateProductInput!): Product!
+  createUser(input: CreateUserInput!): User!
+  login(input: LoginInput!): LoginResponse!
+  logout: String!
+  removeCustomer(id: ID!): Boolean!
+  removeInvoice(id: ID!): Boolean!
+  removeProduct(id: ID!): Boolean!
+  removeUser(id: ID!): Boolean!
+  signup(input: SignupInput!): User!
+  updateCustomer(id: ID!, input: UpdateCustomerInput!): Customer!
+  updateInvoice(id: ID!, input: UpdateInvoiceInput!): Invoice!
+  updateProduct(id: ID!, input: UpdateProductInput!): Product!
+  updateUser(id: ID!, input: UpdateUserInput!): User!
+}
+
+type Product {
+  description: String
+  id: ID!
+  name: String!
+  price: Float!
+  quantity: Float
+}
+
+type Query {
+  customer(id: ID!): Customer!
+  customers: [Customer!]!
+  generateProductAISummary(id: ID!): String!
+  invoice(id: ID!): Invoice!
+  invoices: [Invoice!]!
+  me: User!
+  product(id: ID!): Product!
+  products: [Product!]!
+  user(id: ID!): User!
+  users: [User!]!
+}
+
+input SignupInput {
+  email: String!
+  name: String!
+  password: String!
+  role: String
+}
+
+input UpdateCustomerInput {
+  address: String
+  contact: String
+  email: String
+  name: String
+}
+
+input UpdateInvoiceInput {
+  customerId: String
+  date: String
+  total: Float
+}
+
+input UpdateProductInput {
+  description: String
+  name: String
+  price: Float
+  quantity: Float
+}
+
+input UpdateUserInput {
+  email: String
+  name: String
+  password: String
+  role: String
+}
+
+type User {
+  email: String!
+  id: ID!
+  name: String!
+  role: String!
+}

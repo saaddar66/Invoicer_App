@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/dashboard/revenue/route": "app/api/dashboard/revenue/route.js",
+  "/api/dashboard/stats/route": "app/api/dashboard/stats/route.js",
+  "/customers/page": "app/customers/page.js",
+  "/dashboard/customers/[id]/page": "app/dashboard/customers/[id]/page.js",
+  "/dashboard/customers/page": "app/dashboard/customers/page.js",
+  "/dashboard/invoices/page": "app/dashboard/invoices/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/products/page": "app/dashboard/products/page.js",
+  "/dashboard/profile/page": "app/dashboard/profile/page.js",
+  "/dashboard/users/page": "app/dashboard/users/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/signup/page": "app/signup/page.js",
+  "/users/page": "app/users/page.js"
+}

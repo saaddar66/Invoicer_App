@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///F:/invoicing-app/frontend/src/app/dashboard/page.tsx"],"sourcesContent":["export default function Dashboard() {\r\n    return <h1>Welcome to the Dashboard!</h1>;\r\n  }\r\n  "],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBAAO,8OAAC;kBAAG;;;;;;AACb"}}]
+}
